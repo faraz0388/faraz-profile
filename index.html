@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faraz Ahmed Khan | Cavity QED & Cold Atoms Researcher</title>
+    <meta name="description" content="Official website of Faraz Ahmed Khan, Research Scholar at Raman Research Institute working in Cavity QED, Cold Atoms and Molecules experiment. Alumni of Aligarh Muslim University and All Saints School.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Interactive Canvas Background -->
+    <canvas id="optics-canvas"></canvas>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-light">Ψ</span>
+                <span class="logo-text">Faraz A. Khan</span>
+            </a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#research" class="nav-link">Research</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#simulation" class="nav-link">Interactive Lab</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section hero-section">
+        <div class="container hero-container">
+            <div class="hero-content glass-panel">
+                <div class="badge">Raman Research Institute</div>
+                <h1 class="hero-title">Faraz Ahmed Khan</h1>
+                <p class="hero-subtitle">Research Scholar in Experimental Physics</p>
+                <div class="laser-line-separator"></div>
+                <p class="hero-tagline">
+                    Investigating light-matter interactions at the quantum limit. Exploring <strong>Cavity QED</strong>, <strong>Cold Atoms</strong>, and <strong>Molecules</strong> to probe fundamental quantum phenomena and build quantum technologies.
+                </p>
+                <div class="hero-cta-group">
+                    <a href="#simulation" class="btn btn-primary">Enter Interactive Lab</a>
+                    <a href="#research" class="btn btn-secondary">Explore Research</a>
+                </div>
+            </div>
+            <div class="hero-schematic glass-panel">
+                <div class="schematic-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="schematic-title">Cavity QED Experiment Status</span>
+                </div>
+                <div class="schematic-body">
+                    <div class="metric-row">
+                        <span class="metric-label">Vacuum Pressure:</span>
+                        <span class="metric-val text-neon-blue">1.2 × 10<sup>-10</sup> mbar</span>
+                    </div>
+                    <div class="metric-row">
+                        <span class="metric-label">MOT Temp (Rb-87):</span>
+                        <span class="metric-val text-neon-green">~120 μK</span>
+                    </div>
+                    <div class="metric-row">
+                        <span class="metric-label">Cavity Finesse:</span>
+                        <span class="metric-val text-neon-pink">F ≈ 150,000</span>
+                    </div>
+                    <div class="metric-row">
+                        <span class="metric-label">Coupling Regime:</span>
+                        <span class="metric-val badge-neon">Strong Coupling (g > κ, γ)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="grid-2">
+                <div class="about-text glass-panel">
+                    <h3>Researcher & Experimentalist</h3>
+                    <p>
+                        I am a Research Scholar in the Light and Matter Physics (LAMP) department at the <strong>Raman Research Institute (RRI)</strong>, Bengaluru. My research lies at the intersection of atomic, molecular, and optical (AMO) physics, specifically centering on <strong>Cavity Quantum Electrodynamics (Cavity QED)</strong> and <strong>Cold Atoms & Molecules</strong>.
+                    </p>
+                    <p>
+                        I build and operate precision table-top experimental setups involving ultra-high vacuum systems, high-power tunable lasers, and ultra-high finesse optical cavities. Our goal is to achieve strong quantum coupling between single atoms/molecules and single photons, opening pathways for quantum networking, quantum simulation, and high-precision spectroscopy.
+                    </p>
+                </div>
+                <div class="about-focus glass-panel">
+                    <h3>Core Competencies</h3>
+                    <ul class="skills-list">
+                        <li>
+                            <span class="skill-icon">🎛️</span>
+                            <div>
+                                <strong>Laser Cooling & Trapping</strong>
+                                <p>Designing Magneto-Optical Traps (MOT) and optical dipole lattices for neutral rubidium and molecules.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="skill-icon">🔬</span>
+                            <div>
+                                <strong>High-Finesse Cavities</strong>
+                                <p>Aligning, stabilizing, and coupling Fabry-Pérot micro-cavities for strong coupling experiments.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="skill-icon">⚙️</span>
+                            <div>
+                                <strong>Ultra-High Vacuum (UHV)</strong>
+                                <p>Assembling chamber setups operating at extreme vacuums to preserve quantum coherence times.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="skill-icon">💻</span>
+                            <div>
+                                <strong>Lab Automation & Control</strong>
+                                <p>Instrument interfacing, digital feedback loops (PID), and optical signal processing.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Section -->
+    <section id="research" class="section research-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Research & Projects</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="grid-3">
+                <!-- Project 1 -->
+                <div class="card glass-panel">
+                    <div class="card-icon text-neon-blue">
+                        <svg viewBox="0 0 24 24" width="36" height="36" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path><path d="M12 8v8"></path></svg>
+                    </div>
+                    <h3 class="card-title">Cavity QED</h3>
+                    <p class="card-desc">
+                        By placing ultra-cold atoms inside high-finesse optical resonators, we enhance light-matter interactions. This enables the study of cavity-mediated atom-atom interactions and non-destructive single-atom detection.
+                    </p>
+                    <div class="card-tags">
+                        <span>Strong Coupling</span>
+                        <span>Micro-mirrors</span>
+                        <span>Photon Statistics</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="card glass-panel">
+                    <div class="card-icon text-neon-green">
+                        <svg viewBox="0 0 24 24" width="36" height="36" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"></path><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    </div>
+                    <h3 class="card-title">Cold Atoms & Molecules</h3>
+                    <p class="card-desc">
+                        Utilizing Zeeman slowers and magneto-optical traps, we cool alkali atoms to sub-millikelvin temperatures. We are extending these techniques to create and cool polar diatomic molecules for quantum simulations.
+                    </p>
+                    <div class="card-tags">
+                        <span>Laser Cooling</span>
+                        <span>Zeeman Slower</span>
+                        <span>Dipole Traps</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="card glass-panel">
+                    <div class="card-icon text-neon-pink">
+                        <svg viewBox="0 0 24 24" width="36" height="36" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                    </div>
+                    <h3 class="card-title">Optical Lattices</h3>
+                    <p class="card-desc">
+                        Creating periodic potential landscapes by interfering counter-propagating laser beams. These standing waves act as artificial crystals of light, pinning atoms in place to simulate condensed matter systems.
+                    </p>
+                    <div class="card-tags">
+                        <span>Standing Wave</span>
+                        <span>Quantum Simulation</span>
+                        <span>Mott Insulator</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Education Journey</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <span class="timeline-date">Present</span>
+                        <h3>Raman Research Institute</h3>
+                        <p class="timeline-inst">Research Scholar (Ph.D. Candidate)</p>
+                        <p class="timeline-details">
+                            Affiliated with the Light and Matter Physics (LAMP) group. Actively developing table-top experiments for Cavity QED and Cold Atoms.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <span class="timeline-date">Graduate Studies</span>
+                        <h3>Aligarh Muslim University (AMU)</h3>
+                        <p class="timeline-inst">Bachelor of Science & Master of Science (Physics)</p>
+                        <p class="timeline-details">
+                            Completed both B.Sc. and M.Sc. in Physics. Specialized in Advanced Quantum Mechanics, Spectroscopy, and Laser Physics. Built a solid theoretical and experimental foundation.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <span class="timeline-date">School Education</span>
+                        <h3>All Saints School, Bhopal</h3>
+                        <p class="timeline-inst">High School Certification</p>
+                        <p class="timeline-details">
+                            Nurtured a deep curiosity for physical sciences, mathematics, and computers. Completed school education with top academic performance.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Simulation Section -->
+    <section id="simulation" class="section simulation-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Interactive Optics Lab</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Tweak parameters below to control the physical simulation rendered in the background.</p>
+            </div>
+            
+            <div class="grid-layout-sim">
+                <div class="sim-panel glass-panel">
+                    <h3>Control Panel</h3>
+                    <p class="sim-desc">Adjust the variables of the Magneto-Optical Trap (MOT) and Cavity parameters to see the cooling and trapping effects in real time.</p>
+                    
+                    <div class="control-group">
+                        <div class="control-label-row">
+                            <label for="slider-temp">Laser Detuning (Atom Speed / Temp)</label>
+                            <span id="val-temp" class="val-display">Slow Cooling</span>
+                        </div>
+                        <input type="range" id="slider-temp" min="1" max="10" step="0.5" value="3" class="neon-slider">
+                    </div>
+
+                    <div class="control-group">
+                        <div class="control-label-row">
+                            <label for="slider-laser">Laser Power (Trap Depth)</label>
+                            <span id="val-laser" class="val-display">High</span>
+                        </div>
+                        <input type="range" id="slider-laser" min="1" max="10" step="0.5" value="7" class="neon-slider">
+                    </div>
+
+                    <div class="control-group">
+                        <div class="control-label-row">
+                            <label for="slider-cavity">Cavity Length (Resonance Mode)</label>
+                            <span id="val-cavity" class="val-display">5 Nodes</span>
+                        </div>
+                        <input type="range" id="slider-cavity" min="3" max="8" step="1" value="5" class="neon-slider">
+                    </div>
+
+                    <div class="control-group">
+                        <div class="control-label-row">
+                            <label for="toggle-trap">Optical Lattice Trap</label>
+                            <span id="val-trap" class="val-display">Active</span>
+                        </div>
+                        <div class="toggle-switch-container">
+                            <label class="switch">
+                                <input type="checkbox" id="toggle-trap" checked>
+                                <span class="slider-toggle round"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button id="btn-reset" class="btn btn-primary btn-full">Reset Cold Atoms Cloud</button>
+                </div>
+
+                <div class="sim-legend glass-panel">
+                    <h3>Simulation Guide</h3>
+                    <div class="legend-list">
+                        <div class="legend-item">
+                            <span class="legend-color color-atoms"></span>
+                            <span class="legend-text"><strong>Rubidium Atoms (glowing spheres):</strong> Subject to thermal drift. When they enter the lattice, they are laser-cooled and settle at the potential minima.</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color color-laser"></span>
+                            <span class="legend-text"><strong>Cavity Light Field (glowing standing wave):</strong> Formed by counter-propagating lasers between the curved mirrors. Higher laser power deepens the trapping potential.</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color color-mirrors"></span>
+                            <span class="legend-text"><strong>Curved Mirrors:</strong> Representing the high-finesse optical cavity setup. Adjusting cavity length changes the standing wave nodes.</span>
+                        </div>
+                    </div>
+                    <div class="physics-note">
+                        <span class="note-icon">💡</span>
+                        <p><strong>Physics Principle:</strong> Atoms absorb photons from counter-propagating laser beams and re-emit them isotropically. The net momentum transfer acts as a friction force (optical molasses) cooling atoms to microkelvin temperatures.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get in Touch</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="grid-2">
+                <div class="contact-info glass-panel">
+                    <h3>Contact Information</h3>
+                    <p class="contact-desc">Feel free to reach out to discuss Cavity QED, cold atoms, collaborations, or AMO physics in general.</p>
+                    
+                    <div class="info-list">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <div class="info-details">
+                                <strong>Email</strong>
+                                <a href="mailto:faraz@rri.res.in">faraz@rri.res.in</a>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </div>
+                            <div class="info-details">
+                                <strong>Location</strong>
+                                <p>Light & Matter Physics (LAMP) Department,<br>Raman Research Institute, Sadashivanagar,<br>Bengaluru, Karnataka - 560080, India</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
+                            </div>
+                            <div class="info-details">
+                                <strong>Websites</strong>
+                                <p>
+                                    <a href="https://www.rri.res.in" target="_blank" rel="noopener noreferrer">Raman Research Institute</a><br>
+                                    <a href="https://www.amu.ac.in" target="_blank" rel="noopener noreferrer">Aligarh Muslim University</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-links glass-panel">
+                    <h3>Academic & Professional Networks</h3>
+                    <p class="contact-desc">Follow my updates or find my publications online:</p>
+                    <div class="academic-buttons">
+                        <a href="#" class="btn btn-secondary btn-full btn-icon-text">
+                            <svg class="btn-svg-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                            <span>Google Scholar</span>
+                        </a>
+                        <a href="#" class="btn btn-secondary btn-full btn-icon-text">
+                            <svg class="btn-svg-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="#" class="btn btn-secondary btn-full btn-icon-text">
+                            <svg class="btn-svg-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            <span>GitHub</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Faraz Ahmed Khan. All rights reserved.</p>
+            <p class="footer-credit">Designed for Cavity QED & Cold Atoms Lab, RRI</p>
+        </div>
+    </footer>
+
+    <!-- Main Javascript File -->
+    <script src="simulation.js"></script>
+</body>
+</html>
